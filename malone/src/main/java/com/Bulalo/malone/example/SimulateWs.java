@@ -30,7 +30,7 @@ public class SimulateWs implements CommandLineRunner {
             Message msg = new Message(input, "SERVER");
             //broadcast Channel1
             messagingTemplate.convertAndSend("/topic/channel1", msg);
-            System.out.println("*****************Message sent: " + input);
+            System.out.println("Message sent: " + input);
         }
     }
 
